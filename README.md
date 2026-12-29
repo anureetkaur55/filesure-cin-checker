@@ -45,3 +45,9 @@ Push to GitHub and import the repository in Vercel. `vercel.json` sets the build
 - Industry codes are checked for five digits only.
 - Excel may drop leading zeros when opening the CSV; import those columns as text.
 - Values beginning with `=`, `+`, `-` or `@` gain a leading apostrophe in the CSV to stop formula execution.
+
+## Real Demo
+https://filesure-cin-checker-kappa.vercel.app/
+
+<img width="520" height="715" alt="image" src="https://github.com/user-attachments/assets/3ed94b34-8436-4e1d-99e1-966ac9d09a10" />
+

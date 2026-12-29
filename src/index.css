@@ -1,0 +1,19 @@
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #101828;
+  --color-brand: #2563eb;
+  --color-canvas: #f8fafc;
+}
+
+body { @apply bg-canvas font-sans text-slate-700 antialiased; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+
+@layer components {
+  .btn { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-4 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-brand text-white enabled:hover:bg-blue-700; }
+  .btn-secondary { @apply border border-slate-300 bg-white text-navy enabled:hover:bg-slate-50; }
+  .card { @apply rounded-xl border border-slate-200 bg-white; }
+}

@@ -1,0 +1,15 @@
+export const COMPANY_TYPES = Object.freeze({
+  PLC: 'Public limited company',
+  PTC: 'Private limited company',
+  OPC: 'One Person Company',
+  NPL: 'Not-for-profit (Section 8) company',
+  GOI: 'Government of India company',
+  SGC: 'State Government company',
+  PLN: 'Public limited Nidhi company',
+  FTC: 'Private subsidiary of a foreign company',
+  FLC: 'FLC class (sources disagree on its meaning)',
+  GAP: 'Public company limited by guarantee',
+  GAT: 'Private company limited by guarantee',
+  ULL: 'Public unlimited company',
+  ULT: 'Private unlimited company',
+})
